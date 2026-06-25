@@ -7,6 +7,8 @@
 Este proyecto es una aplicación modular en Python que simula la gestión interna y básica de un restaurante. Permite administrar un inventario de productos (platos y bebidas) y un registro de clientes, demostrando los fundamentos de la Programación Orientada a Objetos (POO), la modularización y el tipado de datos estricto.
 
 ## Estructura del Proyecto
+
+```text
 restaurante_app/
 ├── modelos/
 │   ├── __init__.py
@@ -16,6 +18,7 @@ restaurante_app/
 │   ├── __init__.py
 │   └── restaurante.py  # Gestiona las listas de los modelos mediante métodos
 └── main.py             # Punto de entrada, instanciación y ejecución del programa
+```
 
 ## Tipos de Datos Utilizados
 - **str:** Usado para cadenas de texto descriptivas como nombres de productos y nombres de clientes.
